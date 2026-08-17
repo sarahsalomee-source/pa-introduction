@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposition Amoureuse — Introduction</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --gold: #B8973A; --gold-pale: #D4B96A; --cream: #FAF7F2;
+    --cream-dark: #F0EAE0; --cognac: #A86B45; --text: #2C2518;
+    --text-mid: #6B5E45; --text-light: #9A8C74; --white: #FFFFFF;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Jost', sans-serif; background: var(--cream); color: var(--text); min-height: 100vh; }
+  .site-header { background: var(--white); border-bottom: 1px solid rgba(184,151,58,0.2); padding: 1.2rem 2rem; }
+  .brand { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--gold); letter-spacing: 0.08em; text-transform: uppercase; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 1.5rem 5rem; }
+  .hero { text-align: center; padding: 5rem 0 3rem; }
+  .hero-eyebrow { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
+  .hero h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 5vw, 3.2rem); font-weight: 400; color: var(--text); line-height: 1.2; margin-bottom: 0.5rem; }
+  .hero h1 em { font-style: italic; color: var(--gold); }
+  .hero-sub { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-style: italic; color: var(--text-mid); }
+  .divider { display: flex; align-items: center; gap: 1rem; margin: 2rem 0; }
+  .divider::before, .divider::after { content: ''; flex: 1; height: 0.5px; background: linear-gradient(90deg, transparent, rgba(184,151,58,0.35), transparent); }
+  .divider span { color: var(--gold-pale); font-size: 0.7rem; letter-spacing: 0.2em; }
+  .body-text { font-size: 0.92rem; line-height: 1.9; color: var(--text-mid); margin-bottom: 1rem; text-align: justify; }
+  .body-text strong { color: var(--text); font-weight: 500; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 400; color: var(--gold); margin: 2.5rem 0 1rem; padding-bottom: 0.5rem; border-bottom: 0.5px solid rgba(184,151,58,0.25); }
+  .card { background: var(--white); border: 0.5px solid rgba(184,151,58,0.2); border-radius: 14px; padding: 1.8rem; margin-bottom: 1.2rem; }
+  .card-title { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 600; color: var(--gold); margin-bottom: 0.8rem; }
+  .card-formula { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-style: italic; color: var(--cognac); margin: 0.5rem 0 0.8rem; }
+  .card-desc { font-size: 0.88rem; line-height: 1.85; color: var(--text-mid); }
+  .card-desc + .card-desc { margin-top: 0.8rem; }
+  .bullet-list { list-style: none; margin: 0.8rem 0; }
+  .bullet-list li { font-size: 0.9rem; line-height: 1.8; color: var(--text-mid); padding-left: 1.3rem; position: relative; margin-bottom: 3px; }
+  .bullet-list li::before { content: '✶'; position: absolute; left: 0; color: var(--gold); font-size: 0.65rem; top: 5px; }
+  .attention-box { background: var(--cream-dark); border-left: 3px solid var(--gold); border-radius: 10px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; }
+  .attention-box p { font-size: 0.9rem; line-height: 1.85; color: var(--text-mid); }
+  .attention-box p + p { margin-top: 0.6rem; }
+  .attention-box strong { color: var(--text); }
+  .niveaux-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.2rem 0; }
+  @media(max-width:560px) { .niveaux-grid { grid-template-columns: 1fr; } }
+  .niveau-card { background: var(--white); border: 0.5px solid rgba(184,151,58,0.2); border-radius: 10px; padding: 1rem 1.2rem; text-align: center; }
+  .niveau-card .niveau-label { font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-pale); margin-bottom: 0.4rem; }
+  .niveau-card .niveau-title { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-weight: 600; color: var(--gold); }
+  .question-box { background: var(--white); border: 0.5px solid rgba(184,151,58,0.3); border-left: 3px solid var(--gold); border-radius: 10px; padding: 1.2rem 1.5rem; margin: 1rem 0 1.5rem; }
+  .question-box p { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-style: italic; color: var(--text); line-height: 1.6; }
+  .page-footer { text-align: center; padding: 2rem 0 1rem; border-top: 0.5px solid rgba(184,151,58,0.2); margin-top: 3rem; }
+  .page-footer p { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 0.88rem; color: var(--text-light); margin-bottom: 3px; }
+  footer { text-align: center; padding: 2rem; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 0.82rem; color: var(--text-light); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="brand">Sarah Salomée · Proposition Amoureuse</div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="hero-eyebrow">✶  ✶  ✶</div>
+    <h1><em>Proposition</em> Amoureuse</h1>
+    <div class="hero-sub">Introduction</div>
+    <div class="divider"><span>✶  ✶  ✶</span></div>
+  </div>
+
+  <p class="body-text"><strong>Bienvenue dans l'expérience de la Proposition Amoureuse.</strong></p>
+  <p class="body-text">Ce document est structuré autour de deux niveaux de lecture pour chaque thème.</p>
+  <p class="body-text">Le premier a pour but de t'ancrer dans la réalité de qui tu es aujourd'hui : ton fonctionnement réel, factuel, observable et effectif. Pas une version fantasmée de toi. Pas qui tu penses que tu devrais être, ni qui tu aimerais être, mais comment tu fonctionnes réellement. Avec tes mécanismes de défense, tes peurs, tes compétences, tes forces, tes défis…</p>
+  <p class="body-text">Le second niveau de lecture explore ton désir profond, qui deviendra ton projet de relation.</p>
+
+  <div class="attention-box">
+    <p><strong>Ta Proposition Amoureuse est l'addition de ces deux niveaux :</strong></p>
+    <ul class="bullet-list" style="margin-top:0.6rem">
+      <li>Ton fonctionnement réel aujourd'hui (avec tes traumas, tes peurs, tes compétences…)</li>
+      <li>La direction/le projet de couple que tu proposes d'investir et ce qu'il implique</li>
+    </ul>
+  </div>
+
+  <p class="body-text">La Proposition Amoureuse va t'aider à définir et assumer avec clarté, précision et réalisme ce que tu proposes dans une (potentielle) relation amoureuse aujourd'hui.</p>
+  <p class="body-text">Cette proposition pourra évidemment s'affiner et se préciser au fil du temps et des expériences.</p>
+
+  <div class="attention-box">
+    <p><strong>Une petite astuce :</strong> si tu ne sais pas du tout identifier ce dont tu aurais « besoin » ou ce qui te ferait du bien, observe ce que tu donnes beaucoup aux autres et ce que tu mets un point d'honneur à donner aux autres : de l'écoute, de l'empathie, des services rendus, une attention au consentement, des cadeaux… Peu importe de quoi il s'agit, ce que tu fais attention de donner aux autres parle toujours de ce que TU as besoin de recevoir et la forme sous laquelle tu as besoin de le recevoir.</p>
+  </div>
+
+  <div class="divider"><span>✶  ✶  ✶</span></div>
+
+  <p class="body-text">Selon ton fonctionnement et ton profil, ce document sera plus ou moins challengeant à aborder.</p>
+  <p class="body-text">C'est important que tu y ailles à ton rythme en prenant le temps de prendre conscience de 3 choses quand tu réponds aux questions :</p>
+
+  <div class="niveaux-grid">
+    <div class="niveau-card">
+      <div class="niveau-label">1</div>
+      <div class="niveau-title">Tes sensations physiques (mêmes subtiles), que tu peux décrire dans tes réponses</div>
+    </div>
+    <div class="niveau-card">
+      <div class="niveau-label">2</div>
+      <div class="niveau-title">Tes émotions</div>
+    </div>
+    <div class="niveau-card">
+      <div class="niveau-label">3</div>
+      <div class="niveau-title">Tes pensées</div>
+    </div>
+  </div>
+
+  <p class="body-text">Je t'invite également à être attentif.ve à 3 niveaux de conscience et de profondeur :</p>
+
+  <div class="niveaux-grid">
+    <div class="niveau-card">
+      <div class="niveau-label">Niveau 1</div>
+      <div class="niveau-title">Celui de la SOUFFRANCE</div>
+    </div>
+    <div class="niveau-card">
+      <div class="niveau-label">Niveau 2</div>
+      <div class="niveau-title">Celui de la DOULEUR</div>
+    </div>
+    <div class="niveau-card">
+      <div class="niveau-label">Niveau 3</div>
+      <div class="niveau-title">Celui du DÉSIR PROFOND</div>
+    </div>
+  </div>
+
+  <div class="divider"><span>✶  ✶  ✶</span></div>
+
+  <p class="body-text">La Proposition Amoureuse peut être difficile à aborder voire anxiogène quand :</p>
+  <ul class="bullet-list">
+    <li>Nous avons pris l'habitude de nous déconnecter de nos besoins/désirs profonds et que cela nous rassure</li>
+    <li>Nous avons tendance au « people pleasing »</li>
+    <li>Nous avons des tendances anxieuses</li>
+    <li>Nous avons peur de perdre une relation</li>
+    <li>Nous avons fonctionné dans le flou relationnel pendant longtemps et dans beaucoup de relations</li>
+  </ul>
+
+  <p class="body-text" style="margin-top:1.2rem">Mais elle t'apportera à terme :</p>
+  <ul class="bullet-list">
+    <li>Une clarté et un positionnement clair</li>
+    <li>Une confiance et une sécurité intérieure grandies par cet engagement à toi-même</li>
+    <li>Une plus grande capacité à t'ouvrir en relation (car tu sauras dans quel contexte tu offres ton intimité)</li>
+    <li>Une capacité à être toi-même sécurisant.e pour l'autre en relation</li>
+    <li>Des compétences de communication</li>
+    <li>La capacité de proposer quelque chose qui tienne la route et qui soit pérenne dans le temps, parce qu'ancré dans ton fonctionnement ET ton désir profond (plutôt que du fantasme et du désir traumatique)</li>
+  </ul>
+
+  <div class="attention-box" style="margin-top:1.5rem">
+    <p>Pour chaque thématique, prends un RDV avec toi-même et prends le temps de l'honorer <strong>ET de te célébrer</strong> lorsque cela a été fait.</p>
+    <p>Commence par prendre le temps de sentir et écrire tes sensations, émotions et pensées à la lecture de la question. Observe ton état interne et si possible l'état de ton système nerveux (agressif, fuyant, dorsal ou ventral).</p>
+    <p>Certaines questions supposent d'être en relation pour y répondre. Si tu es célibataire, passe-les simplement.</p>
+  </div>
+
+  <div class="divider"><span>✶  ✶  ✶</span></div>
+
+  <div class="section-title">La structure de base</div>
+  <p class="body-text">Selon Laurent Martinez, il existe 4 structures de relation, dont la dernière (posture « Indéterminée ») n'en est en fait pas une, et mène systématiquement dans des relations insécures et potentiellement « toxiques » pour les deux partenaires.</p>
+
+  <div class="question-box">
+    <p>Positionne-toi : dans laquelle de ces structures as-tu envie de t'engager dans ta vie actuellement, si tu enlèves tout jugement de valeur ?</p>
+    <p style="margin-top:0.6rem">Décris comment tu l'imagines de manière concrète et précise.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Couple exclusif</div>
+    <div class="card-desc">L'engagement est la base.</div>
+    <div class="card-desc">Ce sont deux personnes qui choisissent une exclusivité sexuelle avec les conditions qui leur convienne. Elles définissent ensemble le cadre et les règles de leur relation et la façon concrète dont elles souhaitent s'engager ensemble, l'engagement étant porté par des actes.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Polyamour</div>
+    <div class="card-desc">Chaque partenaire a la possibilité de s'engager dans plusieurs relations en parallèle, avec différentes configurations possibles qui doivent être établies et clarifiées par les deux partenaires.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Libertinage</div>
+    <div class="card-desc">Chaque partenaire a la possibilité d'avoir des rapports sexuels et affectifs avec d'autres personnes, selon les conditions qu'ils définissent ensemble.</div>
+  </div>
+
+  <div class="card" style="border-left: 3px solid var(--cognac)">
+    <div class="card-title" style="color:var(--cognac)">Indéterminé</div>
+    <div class="card-desc">L'un et/ou l'autre ne savent pas vraiment ce qu'ils veulent et y vont au « feeling » pour voir ce qu'il va se passer (en suivant les émotions du moment). Posture assez caractéristique des attachements insécures, qui induit systèmes relationnels et jeux de pouvoir.</div>
+  </div>
+
+  <div class="divider"><span>✶  ✶  ✶</span></div>
+
+  <div class="section-title">Les modèles de dynamiques</div>
+  <p class="body-text">Une relation peut s'articuler autour de 3 dynamiques différentes. Sans vous juger, positionnez-vous clairement sur laquelle vous choisissez manifester dans votre vie aujourd'hui.</p>
+
+  <div class="card">
+    <div class="card-title">Dynamique Indépendante</div>
+    <div class="card-desc">Quelqu'un qui fonctionne en relation de façon indépendante aura tendance à ce que chacun fasse sa vie séparément, indépendamment l'un de l'autre. Cela peut se manifester concrètement par le fait de vivre séparément, de vivre sa vie en « célibataire » (même si cela n'implique pas nécessairement d'autres relations et que l'exclusivité peut rester présente), tout en bénéficiant de certains avantages de la relation intime.</div>
+    <div class="card-formula">Une dynamique indépendante se résume par 1+1 = 2</div>
+    <div class="card-desc">Ce sont souvent des personnes qui refusent une forme de fusion et veulent continuer de vivre leur vie sans « rendre de comptes » à l'autre ou sans vraiment intégrer l'autre dans leur quotidien, et sans être transformé par la relation. Ils veulent garder leurs habitudes et leurs routines, et ont souvent peur d'être envahis.</div>
+    <div class="card-desc">Cette « envie » peut donc provenir d'une tendance « déserteur /distant -saboteur » qui préfèrent souvent ce type de fonctionnement qui leur permet de rester dans le confort de leurs défensives.</div>
+    <div class="card-desc">Mais comme il n'existe pas de vérité absolue, cela peut vraiment être aligné à un désir profond de la personne.</div>
+    <div class="card-desc">A vous de regarder avec sincérité ce qu'il en est pour vous.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Dynamique dépendante</div>
+    <div class="card-formula">La dynamique dépendante peut se résumer par 1+1 = 1</div>
+    <div class="card-desc">C'est un fonctionnement dans lequel les deux partenaires recherchent la fusion, se fondent l'un dans l'autre et dépendent volontairement l'un de l'autre sur plusieurs plans.</div>
+    <div class="card-desc">Les besoins de l'un et l'autre sont souvent une seule et même chose.</div>
+    <div class="card-desc">Cette « envie » peut provenir d'une tendance « abandonnique - ventouse » qui préfèrent souvent ce type de fonctionnement qui leur permet de rester dans le confort de leurs défensives.</div>
+    <div class="card-desc">Mais comme il n'existe pas de vérité absolue, cela peut vraiment être aligné à un désir profond de la personne.</div>
+    <div class="card-desc">A vous de regarder avec sincérité ce qu'il en est pour vous.</div>
+  </div>
+
+  <div class="card" style="border-color: rgba(184,151,58,0.4)">
+    <div class="card-title">Dynamique Interdépendante</div>
+    <div class="card-formula">Cette dynamique implique 1+1 = 3</div>
+    <div class="card-desc">Elle prend en considération l'individualité de chacun sans se perdre, tout en mettant la relation au cœur et au centre.</div>
+    <div class="card-desc">Cette dynamique est un juste équilibre entre une conscience que nous dépendons aussi les uns des autres, tout en utilisant la co-création pour faire ensemble ce que nous n'aurions jamais fait seuls.</div>
+    <div class="card-desc">Elle est souvent le signe d'une maturité relationnelle et de la capacité à s'engager, à collaborer et co-créer avec l'autre sans se perdre, et en respectant les espaces de chacun tout en prenant soin de l'espace relationnel, de « l'enfant énergétique » que constitue l'espace sacré de la relation.</div>
+  </div>
+
+  <div class="divider"><span>✶  ✶  ✶</span></div>
+
+  <div class="section-title">Ta structure relationnelle par thèmes</div>
+  <p class="body-text">Pour chacun des thèmes suivants, il va s'agir d'identifier tes besoins et limites concrètes.</p>
+  <p class="body-text">Une relation consciente est aussi l'association de deux êtres dans leurs fonctionnements respectifs dans le concret, et suppose de prendre en considération cette réalité.</p>
+  <p class="body-text">Je t'invite à répondre vraiment ce qui te vient, même si cela te semble intense, excessif, ou que tu penses que c'est trop, que personne ne pourra te rejoindre ou avoir envie de ça…</p>
+  <p class="body-text">Les questions sont des aides et permettent de donner des pistes afin de faire ce travail, mais tu peux en ajouter autant que tu le souhaites pour approfondir.</p>
+
+  <div class="attention-box">
+    <p><strong>Plus tu vas connaître CLAIREMENT ta façon de fonctionner, et ton projet, plus cela pourra arriver dans ta vie rapidement. C'est logique.</strong></p>
+  </div>
+
+  <div class="page-footer">
+    <p>Sarah Salomée</p>
+    <p>Proposition Amoureuse · 2026</p>
+    <p>© Sarah Salomée</p>
+  </div>
+
+</main>
+
+<footer>Sarah Salomée · Coaching relationnel · © 2026</footer>
+
+</body>
+</html>
